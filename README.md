@@ -145,7 +145,7 @@ Moyu/
 
 ## 📄 许可证
 
-MIT License
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 ---
 

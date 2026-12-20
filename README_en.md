@@ -143,7 +143,7 @@ Issues and Pull Requests are welcome!
 
 ## 📄 License
 
-MIT License
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 ---
 
